@@ -1,0 +1,25 @@
+# Ignore Visual Studio files
+.vs/
+.vsconfig
+
+# Unity folders
+Library/
+Temp/
+Obj/
+obj/
+Logs/
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+
+# Build folders
+Build/
+Builds/
+
+# Others
+*.log
+
+# Rider IDE files
+.idea/
